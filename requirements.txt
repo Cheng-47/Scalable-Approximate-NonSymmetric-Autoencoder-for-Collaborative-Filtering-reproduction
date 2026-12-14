@@ -1,0 +1,10 @@
+# Python 3.13.12 on Windows. PyTorch's CUDA wheel can be installed separately.
+torch==2.7.1
+numpy==2.4.4
+scipy==1.17.1
+pandas==3.0.5
+PyYAML==6.0.3
+tqdm==4.67.3
+threadpoolctl==3.6.0
+matplotlib==3.10.8
+

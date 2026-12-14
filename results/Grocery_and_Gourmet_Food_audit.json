@@ -1,0 +1,10 @@
+{
+  "train_sha256": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+  "train_nusers": 14681,
+  "dev_sha256": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+  "dev_nusers": 14681,
+  "test_sha256": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4",
+  "test_nusers": 14681,
+  "dev_negative_repeat_rows": 6336,
+  "test_negative_repeat_rows": 6363
+}

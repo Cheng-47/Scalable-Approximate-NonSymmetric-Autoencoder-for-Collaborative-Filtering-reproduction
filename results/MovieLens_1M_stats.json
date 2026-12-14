@@ -1,0 +1,10 @@
+{
+  "users": 6032,
+  "items": 3125,
+  "train": 568761,
+  "gram_nnz": 7287307,
+  "dev": 2562,
+  "test": 2874,
+  "candidates": 100,
+  "train_cold_items": 0
+}

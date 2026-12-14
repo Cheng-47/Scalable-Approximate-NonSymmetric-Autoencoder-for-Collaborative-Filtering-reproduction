@@ -1,0 +1,21 @@
+{
+  "LICENSE": "c7dc362f877e5a6a1c7548cd8f509b967179179d4947815f47875b5a7419cda0",
+  "src/helpers/__init__.py": "2537d5d2d3baf4b5fc859ac3af54459607cdab95083b8e49b0ec9deb595a192c",
+  "src/helpers/BaseReader.py": "02f70f5d855b6af7f7f45fc186e67eb08d2041279afa68d00129b1ae49b4bcd9",
+  "src/helpers/BaseRunner.py": "75e45a2c2afe7ac99176a32e84d80034be1b0583cefd6807d591cfe4a924a4f2",
+  "src/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/models/BaseModel.py": "4f9c88ffd9392715485eff976fb9822cfb16ba61ec637801c6f85fadb9f3f8d4",
+  "src/models/BaseImpressionModel.py": "357cb2f0102e6d120e3e8ccce1c446434a44f3b71771108e114ba559854cdbd1",
+  "src/models/general/__init__.py": "2537d5d2d3baf4b5fc859ac3af54459607cdab95083b8e49b0ec9deb595a192c",
+  "src/models/general/BPRMF.py": "58acb8783a62fab5fd862313676aff91e9364ad4757ab7ffe652282790800ab8",
+  "src/models/general/LightGCN.py": "960de4d6abe35b98651e5193ceb2e19e120827497c8fe67950334cb340184239",
+  "src/models/general/POP.py": "b5380ba0a485538ca2422ff5c6158d0418a8d0641f3b55ba4b0bd5ff3a02f2d7",
+  "src/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "src/utils/utils.py": "5d90dc1a36dff898a71b4aad167bd90852b9c0ad84e7e7b185467b03e8461792",
+  "data/MovieLens_1M/MovieLens-1M.ipynb": "bde3bc085f17e9b04f9a0e60d33e1b7a3a9e36f94cdc393a955973f2487213e0",
+  "data/Grocery_and_Gourmet_Food/Amazon.ipynb": "99aa5dd9e05fac76f5305c1172def237689e548b94c442ab97693f3184ae4a79",
+  "data/README.md": "6870bf101ea75bced3c63803a420e0f98080e97559c35e6abf5115477adb12f8",
+  "data/Grocery_and_Gourmet_Food/train.csv": "75847958fbcfec35dd0a20bda43432c22a5d7e5b5fe571fef0b25ff580b475f4",
+  "data/Grocery_and_Gourmet_Food/dev.csv": "39a17a018a883991cce4404a0e9d38bc7f1fda09fb8fafabd3b3e5811fdb9c80",
+  "data/Grocery_and_Gourmet_Food/test.csv": "3e0ac1cf6acc4e4a96964e7334a0a2f592097197ad36f25dc6b336154f834aa4"
+}
